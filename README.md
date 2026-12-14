@@ -1,17 +1,17 @@
-# French Ridge of Medina – Interactive Lot Map
+# Highpointe Crossing – Interactive Lot Map
 
-This repository hosts the interactive lot map for the **French Ridge of Medina** development. It is published with GitHub Pages and embedded in the public website, [frenchridgeofmedina.com](https://frenchridgeofmedina.com) (built on Wix).
+This repository hosts the interactive lot map for the **Highpointe Crossing** development. It is published with GitHub Pages and embedded in the public website, [highpointecrossing.com](https://highpointecrossing.com) (built on Wix).
 
-- **Live map:** https://rachel-contracting.github.io/French-Ridge-of-Medina/GeoMap
+- **Live map:** https://rachel-contracting.github.io/Highpointe-Crossing/GeoMap
 - **Hosting:** GitHub Pages (served directly from this repository)
 
 ## How it is used
 
-The Wix site does not contain the map itself. Instead, a Wix embed element (an HTML iframe) points to the GitHub Pages URL above. When a visitor opens the map page on frenchridgeofmedina.com, the iframe loads `GeoMap.html` from this repository.
+The Wix site does not contain the map itself. Instead, a Wix embed element (an HTML iframe) points to the GitHub Pages URL above. When a visitor opens the map page on highpointecrossing.com, the iframe loads `GeoMap.html` from this repository.
 
 ```
-frenchridgeofmedina.com (Wix)
-        └── iframe → https://rachel-contracting.github.io/French-Ridge-of-Medina/GeoMap
+highpointecrossing.com (Wix)
+        └── iframe → https://rachel-contracting.github.io/Highpointe-Crossing/GeoMap
                           └── GeoMap.html (reads lots.geojson + lots.json)
 ```
 
@@ -28,7 +28,7 @@ Because the site is served straight from this repository, **any change pushed to
 
 ## What the code does
 
-`GeoMap.html` is a self-contained page that draws the French Ridge lots as an interactive map. It loads the lot geometry from `lots.geojson` and the lot information from `lots.json`, and combines them so each lot on the map reflects its current data. Visitors can view and interact with the lots directly on the map.
+`GeoMap.html` is a self-contained page that draws the Highpointe lots as an interactive map. It loads the lot geometry from `lots.geojson` and the lot information from `lots.json`, and combines them so each lot on the map reflects its current data. Visitors can view and interact with the lots directly on the map.
 
 ## How the data is updated
 
