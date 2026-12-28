@@ -125,7 +125,7 @@ function build(img, zones, data) {
   data.filter(r => !zoneIds.has(String(r[CONFIG.idField])))
          .forEach(r => console.warn(`[map] record "${r[CONFIG.idField]}" has no zone`));
 
-  // addLegend(map);
+  addLegend(map);
 }
 
 
